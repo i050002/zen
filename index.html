@@ -260,7 +260,7 @@ document.getElementById('shareBtn').addEventListener('click',async()=>{const sta
 (()=>{
  /* === PENGATURAN ===
     Tempel URL Web App Google Apps Script di bawah (lihat panduan). Kosong = mode uji: ucapan hanya tersimpan di browser ini. */
- const WISH_URL='';
+ const WISH_URL='https://script.google.com/macros/s/AKfycbxk8xMLK9Eg8P7KDhzkG346412-KbsOcHV8ERfnaXtDb5O9bovFT_jbqkbBelBV-IBI/exec';
  const form=document.getElementById('wishForm'),list=document.getElementById('wishList'),status=document.getElementById('wishStatus'),send=document.getElementById('wishSend'),msg=document.getElementById('wishMsg'),len=document.getElementById('wishLen'),nameIn=document.getElementById('wishName'),summary=document.getElementById('wishSummary');
  const LS='zy-wishes';let items=[];
  const guest=(new URLSearchParams(location.search).get('to')||'').trim();if(guest)nameIn.value=guest.slice(0,60);
